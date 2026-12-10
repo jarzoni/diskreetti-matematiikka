@@ -1,7 +1,7 @@
 :root {
   --ink: #102a43;
   --ink-2: #334e68;
-  --muted: #627d98;
+  --muted: #4f6680;
   --paper: #f8faf7;
   --surface: #ffffff;
   --line: #d9e2ec;
@@ -563,3 +563,5 @@ footer p { color: var(--muted); font-size: 13px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+/* Koristeellinen järjestysnumero piirretään CSS:llä, ruudunlukija ohittaa sen */
+.step-number::before { content: attr(data-n); }
